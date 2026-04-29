@@ -1,66 +1,106 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+Panduan Penggunaan Website Jelajah KI Sulsel (User Umum)
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+1. Akses Website
+- Buka browser dan kunjungi alamat website Jelajah KI Sulsel.
+- Anda akan langsung diarahkan ke halaman Beranda.
 
-## About Laravel
+2. Fitur Utama di Beranda
+- Peta Interaktif: Klik/hover kabupaten/kota untuk melihat statistik Kekayaan Intelektual Komunal (KIK) di wilayah tersebut.
+- Pencarian Data: Gunakan kolom pencarian untuk mencari data KIK berdasarkan kata kunci.
+- Panduan Kekayaan Intelektual: Klik card fitur utama untuk melihat daftar data (misal: Kekayaan Intelektual Komunal, Indikasi Geografis).
+- Statistik KIK: Lihat statistik jumlah data KIK per jenis dan total keseluruhan.
+- Popup Berita Terbaru: Berita terbaru akan muncul otomatis di beranda.
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+3. Eksplorasi Data KIK
+- Klik menu atau card pada beranda untuk melihat daftar data per jenis: EBT, PT, IG, SDG, PIG, IA.
+- Klik pada salah satu item di daftar untuk melihat detail lengkap data tersebut.
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+4. Download Panduan
+- Pada setiap card fitur utama, klik tombol Unduh Panduan Permohonan untuk mengunduh file PDF panduan permohonan.
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+5. Melihat Data Berdasarkan Wilayah
+- Klik pada kabupaten/kota di peta untuk melihat statistik KIK di wilayah tersebut.
 
-## Learning Laravel
+6. Berita Terkini
+- Popup berita akan muncul otomatis di beranda. Klik tombol close untuk menutup popup.
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+Catatan:
+- Semua fitur di atas dapat diakses tanpa login.
+- Untuk mengelola data (input, edit, hapus), hanya admin yang bisa login ke halaman admin.
 
-You may also try the [Laravel Bootcamp](https://bootcamp.laravel.com), where you will be guided through building a modern Laravel application from scratch.
+============================================
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+Panduan Penggunaan Website Jelajah KI Sulsel (Admin)
 
-## Laravel Sponsors
+============================================
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+**1. Login Admin**
+- Buka halaman login melalui link berikut (link steleh hosting).
+- Masukkan email dan password yang sudah terdaftar.
+- Jika Anda admin baru, klik "Registrasi" di bawah tombol login, lalu lengkapi data dan tunggu hingga admin utama melakukan approval (status Anda akan menjadi "menunggu verifikasi").
+- Jika login gagal, pastikan email dan password sudah benar. Jika masih bermasalah, hubungi admin utama untuk bantuan.
 
-### Premium Partners
+**2. Dashboard Admin**
+- Setelah login, Anda akan diarahkan ke Dashboard Admin.
+- Dashboard menampilkan statistik data KIK, grafik bulanan, dan daftar data terbaru.
+- Navigasi utama admin ada di sidebar kiri (menu data, berita, approval, dll).
 
-- **[Vehikl](https://vehikl.com/)**
-- **[Tighten Co.](https://tighten.co)**
-- **[WebReinvent](https://webreinvent.com/)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel/)**
-- **[Cyber-Duck](https://cyber-duck.co.uk)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Jump24](https://jump24.co.uk)**
-- **[Redberry](https://redberry.international/laravel/)**
-- **[Active Logic](https://activelogic.com)**
-- **[byte5](https://byte5.de)**
-- **[OP.GG](https://op.gg)**
+**3. Manajemen Data KIK**
+- Pilih menu data (EBT, PT, IG, SDG, PIG, IA) di sidebar.
+- Setiap menu menampilkan daftar data terkait.
+- Untuk menambah data, klik tombol "+ Tambah" di halaman daftar.
+- Untuk mengedit data, klik tombol "Edit" di baris data yang diinginkan.
+- Untuk menghapus data, klik tombol "Hapus" dan konfirmasi.
+- Untuk import data, gunakan tombol "Import Excel" (jika tersedia), lalu upload file sesuai template.
+- Untuk download template, klik tombol "Download Template".
+- Data yang diinput akan langsung tampil di website user setelah disimpan.
 
-## Contributing
+**4. Manajemen Berita**
+- Pilih menu "Berita" di sidebar.
+- Untuk menambah berita, klik "+ Tambah Berita".
+- Isi form berita: tanggal, gambar/video, deskripsi, isi, dan link (opsional).
+- Berita bisa berupa gambar atau video (maksimal 1GB).
+- Untuk edit/hapus berita, gunakan tombol di daftar berita.
+- Berita terbaru akan muncul di beranda user dalam bentuk popup.
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+**5. Approval Admin**
+- Menu "Approval Admin" hanya muncul untuk admin aktif (is_admin=1).
+- Di halaman ini, Anda dapat:
+  - Melihat daftar calon admin yang menunggu approval (is_admin=0).
+  - Approve admin baru dengan klik tombol "Approve".
+  - Melihat daftar admin aktif (is_admin=1) dan menghapus admin (kecuali super admin).
+  - Super admin (Admin@go.id) tidak bisa dihapus.
+- Jika ada admin baru yang tidak dikenal, jangan approve sebelum konfirmasi.
 
-## Code of Conduct
+**6. Edit Profile**
+- Klik menu "Profile" di dropdown/topbar kanan atas.
+- Anda dapat mengubah nama dan password.
+- Untuk mengubah password, masukkan password lama, password baru, dan konfirmasi password baru.
+- Jika password lama salah, update gagal dan muncul pesan error.
+- Setelah update profile, Anda akan logout otomatis dan harus login ulang.
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+**7. Logout**
+- Klik "Logout" di dropdown/topbar untuk keluar dari sistem.
+- Selalu logout jika selesai menggunakan sistem, terutama di komputer bersama.
 
-## Security Vulnerabilities
+**8. Tips Keamanan untuk Admin**
+- Jangan bagikan akun admin ke orang lain.
+- Gunakan password yang kuat dan rutin ganti password.
+- Hanya approve admin yang benar-benar dipercaya.
+- Super admin (Admin@go.id) tidak bisa dihapus untuk menjaga keamanan sistem.
+- Jika ada aktivitas mencurigakan, segera hubungi super admin atau tim pengembang.
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+**9. Troubleshooting Umum**
+- **Lupa password:** Hubungi super admin untuk reset password.
+- **Tidak bisa login:** Pastikan email dan password benar, dan status sudah di-approve.
+- **Tidak bisa approve/hapus admin:** Pastikan Anda admin aktif, dan bukan super admin yang dihapus.
+- **Upload gagal:** Pastikan file sesuai format dan ukuran maksimal.
+- **Data tidak muncul di user:** Cek status data, refresh halaman, atau hubungi tim pengembang.
 
-## License
+**10. Kontak Bantuan**
+- Jika membutuhkan bantuan lebih lanjut, silakan hubungi admin utama atau tim pengembang melalui kontak yang tersedia di website.
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+============================================
+
+Panduan ini dapat diperbarui sesuai kebutuhan dan perkembangan sistem.
+Jika membutuhkan bantuan lebih lanjut, silakan hubungi admin utama atau tim pengembang.
